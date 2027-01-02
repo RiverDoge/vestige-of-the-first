@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <title>The Vestige of the First</title>
+    <!-- TaleSpire's side panel (talespire/). TaleSpire calls vestigeState by name, from the symbiote's manifest, and may do it before the page's own code is there. -->
+    <script>
+      window.vestigeReady = new Promise((ready) => {
+        window.vestigeState = (event) => {
+          if (event.kind === 'hasInitialized') ready();
+        };
+      });
+    </script>
+    <script type="module" crossorigin src="./assets/panel-KdZPAcpL.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-WkwZ5CU-.js">
+    <link rel="modulepreload" crossorigin href="./assets/hall-Dkqx__25.js">
+    <link rel="modulepreload" crossorigin href="./assets/base-D72iLbyY.js">
+    <link rel="stylesheet" crossorigin href="./assets/base-B0i1aHyg.css">
+    <link rel="stylesheet" crossorigin href="./assets/panel-BDzCrAzp.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
